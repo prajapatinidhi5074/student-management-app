@@ -1,0 +1,36 @@
+{
+    "flutter":  {
+                    "platforms":  {
+                                      "android":  {
+                                                      "default":  {
+                                                                      "projectId":  "student-management-nidhi",
+                                                                      "appId":  "1:381517286662:android:7a505c80769d3e6b00e287",
+                                                                      "fileOutput":  "android/app/google-services.json"
+                                                                  }
+                                                  },
+                                      "dart":  {
+                                                   "lib/firebase_options.dart":  {
+                                                                                     "projectId":  "student-management-nidhi",
+                                                                                     "configurations":  {
+                                                                                                            "android":  "1:381517286662:android:7a505c80769d3e6b00e287",
+                                                                                                            "web":  "1:381517286662:web:b234c415f9430dfc00e287"
+                                                                                                        }
+                                                                                 }
+                                               }
+                                  }
+                },
+    "hosting":  {
+                    "public":  "build/web",
+                    "ignore":  [
+                                   "firebase.json",
+                                   "**/.*",
+                                   "**/node_modules/**"
+                               ],
+                    "rewrites":  [
+                                     {
+                                         "source":  "**",
+                                         "destination":  "/index.html"
+                                     }
+                                 ]
+                }
+}

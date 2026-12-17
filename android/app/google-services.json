@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "381517286662",
+    "project_id": "student-management-nidhi",
+    "storage_bucket": "student-management-nidhi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:381517286662:android:7a505c80769d3e6b00e287",
+        "android_client_info": {
+          "package_name": "com.example.student_management_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHe9mzm4FVdhptrNEfM2iuk02BIgKyLw0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
